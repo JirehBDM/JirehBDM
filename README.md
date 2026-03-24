@@ -5,16 +5,16 @@ This is a fresh profile where I'll upload some smaller projects and experiments 
 
 ## Education
 Bachelor of Science
-- Major : BioMedical Engineering
+- Major: BioMedical Engineering
 - Minors: Mechanical Engineering & Electrical Engineering
     
 *University of North Texas (Expected May 2028)*
   
-## Tools
--  MatLab
--  SolidWorks
--  Python
--  C++
+## Skills
+-  Languages: MatLab, Python, C++
+-  Tools: SolidWorks, Google Apps, Microsoft 365
+-  System: Linux
+-  Core Strengths: Communication, problem solving, analytical thinking.
 
 ## A Bit About Me
 -  I have a beautiful dog.
