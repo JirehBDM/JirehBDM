@@ -4,11 +4,11 @@ I work mostly with MatLab and Solidworks, and I dabble a bit in Python and C++.
 This is a fresh profile where I'll upload some smaller projects and experiments i've completed in class and in my spare time.
 
 ## Education
-Bachelor of Science
+### Bachelor of Science
 - Major: BioMedical Engineering
 - Minors: Mechanical Engineering & Electrical Engineering
     
-*University of North Texas (Expected May 2028)*
+### *University of North Texas (Expected May 2028)*
   
 ## Skills
 -  Languages: MatLab, Python, C++
