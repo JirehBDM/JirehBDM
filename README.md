@@ -3,6 +3,13 @@ I'm Jireh, a BioMedical Engineering student at the University of North Texas in 
 I work mostly with MatLab and Solidworks, and I dabble a bit in Python and C++.
 This is a fresh profile where I'll upload some smaller projects and experiments i've completed in class and in my spare time.
 
+## Education
+Bachelor of Science
+- Major : BioMedical Engineering
+- Minors: Mechanical Engineering & Electrical Engineering
+    
+*University of North Texas (Expected May 2028)*
+  
 ## Tools
 -  MatLab
 -  SolidWorks
@@ -12,6 +19,7 @@ This is a fresh profile where I'll upload some smaller projects and experiments 
 ## A Bit About Me
 -  I have a beautiful dog.
 -  I play guitar.
+-  I make digital art. (Not AI-generated)
 -  Other than english, I can speak spanish and french.
 
 <!--
